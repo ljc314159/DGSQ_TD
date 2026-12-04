@@ -1,0 +1,40 @@
+{
+  "source": "user-supplied CSV files",
+  "row_order": "unchanged",
+  "standard_deviation_ddof": 0,
+  "datasets": {
+    "intel": {
+      "uploaded_name": "IntelLab(1).csv",
+      "file": "IntelLab.csv",
+      "column": "temperature",
+      "n": 10000,
+      "mean": 11.95008768,
+      "std_ddof0": 9.579728501344713,
+      "min": -38.4,
+      "max": 122.153,
+      "negative_values": 10,
+      "zero_values": 0,
+      "sha256": "76bc3be3133fff9f450f4b82c99f50a73f4ef55528af8d0c954eda592148b10a",
+      "paper_mean": 11.95,
+      "paper_std": 9.58,
+      "metadata": "No timestamp or region columns supplied; row order is not verified chronology.",
+      "decimal_places": 4
+    },
+    "metro": {
+      "uploaded_name": "Metro(1).csv",
+      "file": "Metro.csv",
+      "column": "traffic_volume",
+      "n": 10000,
+      "mean": 3161.44,
+      "std_ddof0": 2024.6899999753048,
+      "min": 1.0,
+      "max": 7280.0,
+      "negative_values": 0,
+      "zero_values": 0,
+      "sha256": "0e45c81474b9123fd39ec48b658ad1c6383beaad113fc8c3a7573ae6bbe37242",
+      "paper_mean": 3161.44,
+      "paper_std": 2024.69,
+      "metadata": "No timestamp or region columns supplied; row order is not verified chronology."
+    }
+  }
+}

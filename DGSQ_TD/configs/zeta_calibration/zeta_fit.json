@@ -1,0 +1,61 @@
+{
+  "method": "pooled_median_of_actual_dynamic_GSQ_reputation_changes",
+  "partition": "train",
+  "split_seed": 42,
+  "pilot": "Fixed Low",
+  "recruitment": "external_seeded_uniform",
+  "fixed_gap": 9,
+  "total_publication_slots": 500,
+  "users": 100,
+  "recruit_count": 10,
+  "rho": 0.2,
+  "seeds": [
+    17,
+    42,
+    83,
+    126,
+    219,
+    347,
+    512,
+    684,
+    791,
+    936
+  ],
+  "rmin": 0.01,
+  "datasets": {
+    "intel": {
+      "emax": 3.5,
+      "etbp_dmax": 35.0
+    },
+    "metro": {
+      "emax": 294.7,
+      "etbp_dmax": 2947.0
+    }
+  },
+  "initial_GSQ_excluded": true,
+  "not_issue_excluded": true,
+  "zero_changes_included": true,
+  "n": 1000,
+  "zero_count": 181,
+  "per_dataset": {
+    "intel": {
+      "n": 500,
+      "median": 0.3696509061808367,
+      "zero_count": 25
+    },
+    "metro": {
+      "n": 500,
+      "median": 0.25395756099357253,
+      "zero_count": 156
+    }
+  },
+  "zeta": 0.30769364843564173,
+  "phi": 3.249985838460242,
+  "beta": 0.30769364843564173,
+  "psi": 3.5,
+  "reference_sha256": {
+    "intel": "76bc3be3133fff9f450f4b82c99f50a73f4ef55528af8d0c954eda592148b10a",
+    "metro": "0e45c81474b9123fd39ec48b658ad1c6383beaad113fc8c3a7573ae6bbe37242"
+  },
+  "pilot_log_sha256": "397650ddfccdac2681cf8fb2f7d711bb6ca9525afc3230804a6688664fcd8dd4"
+}
